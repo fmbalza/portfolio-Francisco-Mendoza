@@ -73,7 +73,7 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
     experiences: [
       {
         company: "GSATEK",
-        year: "2024 - Presente",
+        year: "2025 - Presente",
         role: "Arquitecto de Software | Desarrollador IA & Odoo",
         description: [
           "Arquitecto de Software en el proyecto 'Writefy' para la redacción automatizada de memorias técnicas.",
